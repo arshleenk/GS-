@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>gs furnitures</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <nav class="nav">
+      <div class="logo">GS<span>FURNITURES</span></div>
+      <ul class="nav-links">
+        <li><a href="#collection">Collection</a></li>
+        <li><a href="#why-us">Why Us</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="btn-primary nav-btn" id="nav-cta">Book Consultation</button>
+    </nav>
+
+    <div class="hero-content">
+      <div class="hero-text">
+        <h1>Premium Executive Office Chairs</h1>
+        <p>
+          Hand‑crafted comfort with luxury materials, designed to elevate every workspace.
+        </p>
+        <div class="hero-actions">
+          <button class="btn-primary" id="view-chairs">View Collection</button>
+          <button class="btn-ghost" id="hero-contact">Talk to Specialist</button>
+        </div>
+        <p class="hero-note">Free shipping &amp; installation on all orders.</p>
+      </div>
+      <div class="hero-image-card">
+        <img src="t newarrival.jpeg" alt="Luxury brown executive office chair" />
+        <div class="badge">New Arrival</div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="collection" class="section collection">
+      <div class="section-heading">
+        <h2>Signature Collection</h2>
+        <p>Select from our most loved executive models.</p>
+      </div>
+
+      <div class="grid">
+        <article class="product-card">
+          <div class="product-image-wrap">
+            <img src="t  hero2.jpeg" alt="Classic walnut executive chair" />
+          </div>
+          <div class="product-body">
+            <h3>Regent Walnut</h3>
+            <p>Warm walnut finish with deep‑cushion lumbar support for long hours.</p>
+            <div class="product-meta">
+              <span class="price"></span>
+              <span class="tag">Best Seller</span>
+            </div>
+            <button class="btn-secondary buy-btn">Add to Cart</button>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-image-wrap">
+            <img src="t hero1.jpeg" alt="Dark leather luxury office chair" />
+          </div>
+          <div class="product-body">
+            <h3>Noir Executive</h3>
+            <p>Deep espresso leather with quilted backrest and polished chrome base.</p>
+            <div class="product-meta">
+              <span class="price"></span>
+              <span class="tag">Limited</span>
+            </div>
+            <button class="btn-secondary buy-btn">Add to Cart</button>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-image-wrap">
+            <img src="t hero.jpeg" alt="Camel leather ergonomic office chair" />
+          </div>
+          <div class="product-body">
+            <h3>Camel Studio</h3>
+            <p>Soft camel leather with adjustable height and 360° glide casters.</p>
+            <div class="product-meta">
+              <span class="price"></span>
+              <span class="tag">New</span>
+            </div>
+            <button class="btn-secondary buy-btn">Add to Cart</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="why-us" class="section why">
+      <div class="section-heading">
+        <h2>Why Choose GS FURNITURES</h2>
+      </div>
+      <div class="features">
+        <div class="feature">
+          <h3>Premium Materials</h3>
+          <p>High‑density foam, rich faux‑leather, and solid bases for long‑term durability.</p>
+        </div>
+        <div class="feature">
+          <h3>Ergonomic Design</h3>
+          <p>Built for posture support with cushioned lumbar zones and smooth tilt.</p>
+        </div>
+        <div class="feature">
+          <h3>White‑Glove Service</h3>
+          <p>Delivered, assembled, and placed exactly where you want it in your office.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="section-heading">
+        <h2>Book a Consultation</h2>
+        <p>Share your details and a specialist will reach out within 24 hours.</p>
+      </div>
+
+      <form class="contact-form" id="contact-form" action="https://formspree.io/f/xjknepqr" method="post">
+
+        <div class="form-row">
+          <div class="form-control">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" required />
+          </div>
+          <div class="form-control">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-control">
+            <label for="company">Company</label>
+            <input type="text" id="company" name="company" />
+          </div>
+          <div class="form-control">
+            <label for="quantity">Chairs Needed</label>
+            <input type="number" id="quantity" name="quantity" min="1" />
+          </div>
+        </div>
+        <div class="form-control">
+          <label for="message">Project Details</label>
+          <textarea id="message" name="message" rows="4"></textarea>
+        </div>
+        <button type="submit" class="btn-primary form-btn">Send Request</button>
+        <p class="form-success" id="form-success">Thank you! We will contact you soon.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© GS FURNITURES. All rights reserved.  Contact:85281-41469/p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
